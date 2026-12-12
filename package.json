@@ -1,0 +1,12 @@
+{
+  "name": "primal-lab",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs"
+  },
+  "dependencies": {
+    "three": "0.170.0",
+    "@dimforge/rapier3d-compat": "0.17.3",
+    "esbuild": "0.28.2"
+  }
+}
